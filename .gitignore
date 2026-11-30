@@ -1,0 +1,5 @@
+# Exclude Excel temp lock files, scratch scripts, and raw CSV (already in Raw_Data sheet)
+~$*.xlsx
+scripts/
+WA_Fn-UseC_-Telco-Customer-Churn.csv
+__pycache__/
